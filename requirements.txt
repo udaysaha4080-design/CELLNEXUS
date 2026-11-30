@@ -1,0 +1,25 @@
+# CELLNEXUS requirements — Python 3.11+ (tested on 3.12)
+# Core (required)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+Pillow>=10.0
+PySide6>=6.5
+
+# Recommended (image / genomics) — the app works without these,
+# using pure numpy/scipy/Pillow fallbacks; install for full features.
+opencv-python-headless>=4.8
+scikit-image>=0.21
+scikit-learn>=1.3
+tifffile>=2023.0
+anndata>=0.10
+scanpy>=1.9
+leidenalg>=0.10
+umap-learn>=0.5
+
+# Optional deep-learning segmentation (Image Lab works without it)
+# cellpose>=2.2
+
+# Testing
+pytest>=7.0
